@@ -1,0 +1,47 @@
+TP 1.1 – Identification des Besoins Décisionnels
+Entreprise : ElectroTech
+
+Question métier 1 :
+Quels sont les produits qui génèrent le plus de chiffre d’affaires ?
+KPIs :
+- Chiffre d’affaires par produit
+- Quantité totale vendue par produit
+Sources de données :
+- Base de données des commandes
+- Base de données des produits
+
+Question métier 2 :
+Quelles régions réalisent le plus de ventes ?
+KPIs :
+- Chiffre d’affaires par région
+- Nombre de produits vendus par région
+Sources de données :
+- Base de données des ventes
+- Données logistiques / adresse client
+
+Question métier 3 :
+Quels sont les produits les plus vendus ?
+KPIs :
+- Quantité totale vendue par produit
+- Nombre de transactions par produit
+Sources de données :
+- Base de données des commandes
+- Historique des ventes
+
+Question métier 4 :
+Comment évoluent les ventes dans le temps ?
+KPIs :
+- Chiffre d’affaires par mois
+- Nombre de ventes par mois
+Sources de données :
+- Base de données des ventes
+- Dimension temps (date des transactions)
+
+Question métier 5 :
+Quel est le panier moyen des clients ?
+KPIs :
+- Panier moyen par transaction
+- Montant total des ventes / nombre de commandes
+Sources de données :
+- Base de données des commandes
+- CRM (informations clients)
